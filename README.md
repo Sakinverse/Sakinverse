@@ -30,7 +30,7 @@
 ## 🛠️ Languages & Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,git,github,vscode,figma," />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,javascript,react,git,github,vscode,figma,mui,firebase" />
 </p>
 
 ---
